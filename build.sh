@@ -145,7 +145,7 @@ if [ -f ${system_root}/usr/share/kodi/.kodi.zip ]; then
 fi
 
 echo "Downloading.kodi.zip file"
-wget -O.kodi.zip "https://ykj-eos-dg5-01.eos-dongguan-6.cmecloud.cn/70886642ca9d4a5bba4b68747406d3c4086?response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%27.kodi.zip&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260523T042032Z&X-Amz-SignedHeaders=host&X-Amz-Expires=900&X-Amz-Credential=9T1UKBIX6OJSR5XN2F2T%2F20260523%2Fdefault%2Fs3%2Faws4_request&t=2&u=1039889218191379647&ot=personal&oi=1039889218191379647&f=Flj02xk3vMV8xd4ir5etGg4Xllq2DbyJf&ext=eyJ1dCI6MX0%3D&X-Amz-Signature=f816e54eb1a34b0e662202aba917fa7b092db33ccb63f94c112cfd1d369f73fb"
+wget -O.kodi.zip "https://ykj-eos-dg5-01.eos-dongguan-6.cmecloud.cn/c6b66fab2ccf48ec9870e8fe4a50d8fe086?response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%27.kodi.zip&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261210T035149Z&X-Amz-SignedHeaders=host&X-Amz-Expires=900&X-Amz-Credential=9T1UKBIX6OJSR5XN2F2T%2F20261210%2Fdefault%2Fs3%2Faws4_request&t=2&r=1955694419483097856.1955694419483097857&u=1039889218191379647&ot=personal&oi=1039889218191379647&f=Fhl6ilddRJlY1U-gqpdRBD5WGAv4Z0TVW&ext=eyJ1dCI6MSwidW0iOjAsImN0Ijo5LCJjaCI6IjEwMDAwMDM0In0%3D&X-Amz-Signature=6f5b2aabf133a467df2f3d970798f18d0dc60aeb78df2e0eb2d8a2a0807ce44f"
 if [ $? -ne 0 ]; then
     echo "下载.kodi.zip 文件失败"
     exit 1
